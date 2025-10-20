@@ -34,7 +34,7 @@ data:extend(
 	subgroup = "raw-material",
     ingredients =
     {
-      mods.bzcarbon and {type = "item", name = "graphite", amount = 1}
+      mods["bzcarbon2"] and {type = "item", name = "graphite", amount = 1}
       or {type = "fluid", name = "sulfuric-acid", amount = 3},
       {type = "fluid", name = "water", amount = 25, catalyst_amount = 25},
       {type = "item",  name = "tin-ore", amount = 9}
