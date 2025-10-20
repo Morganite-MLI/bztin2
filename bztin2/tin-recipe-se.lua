@@ -20,7 +20,7 @@ if mods["space-exploration"] then
   {
     type = "item",
     name = "tin-ingot",
-    icons = {{icon = "__bztin__/graphics/icons/tin-ingot.png", icon_size = 128}},
+    icons = {{icon = "__bztin2__/graphics/icons/tin-ingot.png", icon_size = 128}},
     order = "b-b",
     stack_size = 50,
     subgroup = "tin",
@@ -32,7 +32,7 @@ if mods["space-exploration"] then
     max_temperature = 232,
     base_color = {r=191, g=219, b=233},
     flow_color = {r=191, g=219, b=233},
-    icons = {{icon = "__bztin__/graphics/icons/molten-tin.png", icon_size = 128}},
+    icons = {{icon = "__bztin2__/graphics/icons/molten-tin.png", icon_size = 128}},
     order = "a[molten]-a",
     pressure_to_speed_ratio = 0.4,
     flow_to_energy_ratio = 0.59,
@@ -76,8 +76,8 @@ if mods["space-exploration"] then
     name = "tin-ingot-to-plate",
 
     icons = {
-      {icon = "__bztin__/graphics/icons/tin-plate.png", icon_size = 128},
-      {icon = "__bztin__/graphics/icons/tin-ingot.png", icon_size = 128, scale = 0.125, shift = {-8, -8}},
+      {icon = "__bztin2__/graphics/icons/tin-plate.png", icon_size = 128},
+      {icon = "__bztin2__/graphics/icons/tin-ingot.png", icon_size = 128, scale = 0.125, shift = {-8, -8}},
     },
     results = {
       {type = "item", name = "tin-plate", amount = 10},

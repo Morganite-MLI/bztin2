@@ -15,7 +15,7 @@ if mods["Krastorio2"] then
       unlocked_by = "tin-matter-processing",
     },
     k2baseicon = "stone",
-    icon = { icon = "__bztin__/graphics/icons/tin-ore.png", icon_size = 64, scale = 1.4}
+    icon = { icon = "__bztin2__/graphics/icons/tin-ore.png", icon_size = 64, scale = 1.4}
   })
 
   util.k2matter({

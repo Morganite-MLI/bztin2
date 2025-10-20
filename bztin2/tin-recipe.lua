@@ -13,10 +13,10 @@ data:extend({
     order = "d[tin-plate]",
     icons = (mods["Krastorio2"] and
         {
-          { icon = "__bztin__/graphics/icons/tin-plate.png", icon_size = 128},
-          { icon = "__bztin__/graphics/icons/tin-ore.png", icon_size = 64, scale=0.125, shift= {-8, -8}},
+          { icon = "__bztin2__/graphics/icons/tin-plate.png", icon_size = 128},
+          { icon = "__bztin2__/graphics/icons/tin-ore.png", icon_size = 64, scale=0.125, shift= {-8, -8}},
         } or {
-          { icon = "__bztin__/graphics/icons/tin-plate.png", icon_size = 128},
+          { icon = "__bztin2__/graphics/icons/tin-plate.png", icon_size = 128},
         }
 ),
     -- (mods["Krastorio2"] and
@@ -51,7 +51,7 @@ data:extend({
   {
     type = "item",
     name = "tin-plate",
-    icon = "__bztin__/graphics/icons/tin-plate.png",
+    icon = "__bztin2__/graphics/icons/tin-plate.png",
     icon_size = 128,
     subgroup = "raw-material",
     order = "b[tin-plate]",
@@ -73,7 +73,7 @@ data:extend({
   {
     type = "item",
     name = "solder",
-    icon = "__bztin__/graphics/icons/solder.png",
+    icon = "__bztin2__/graphics/icons/solder.png",
     icon_size = 128,
     subgroup = "intermediate-product",
     order = "b[solder]",
@@ -105,8 +105,8 @@ data:extend({
     subgroup = "vulcanus-processes",
     order = "z[casting]-d[casting-solder]",
     icons = {
-      {icon = "__bztin__/graphics/icons/solder.png", icon_size = 128, shift={-4,4}},
-      {icon = "__bztin__/graphics/icons/molten-tin-sa.png", icon_size = 64, shift={4,-4}},
+      {icon = "__bztin2__/graphics/icons/solder.png", icon_size = 128, shift={-4,4}},
+      {icon = "__bztin2__/graphics/icons/molten-tin-sa.png", icon_size = 64, shift={4,-4}},
     },
     enabled = false,
     ingredients = solder_casting,
@@ -124,8 +124,8 @@ data:extend({
     type = "technology",
     name = "alloy-separation",
     icons = {
-      {icon = "__bztin__/graphics/icons/solder.png", icon_size = 128, scale = 0.33, shift = {0,-6}},
-      {icon = "__bztin__/graphics/icons/tin-plate.png", icon_size = 128, scale = 0.25, shift = {-6,4}},
+      {icon = "__bztin2__/graphics/icons/solder.png", icon_size = 128, scale = 0.33, shift = {0,-6}},
+      {icon = "__bztin2__/graphics/icons/tin-plate.png", icon_size = 128, scale = 0.25, shift = {-6,4}},
       mods["bzlead2"] and {icon = "__bzlead2__/graphics/icons/lead-plate.png", icon_size = 64, scale = 0.5, shift = {6,4}} or
       {icon = "__base__/graphics/icons/copper-plate.png", icon_size = 64, scale = 0.5, shift = {6,4}},
     },
@@ -148,7 +148,7 @@ if mods.bzaluminum2 and not mods["bzlead2"] then
   {
     type = "technology",
     name = "solder",
-    icon = "__bztin__/graphics/icons/solder.png",
+    icon = "__bztin2__/graphics/icons/solder.png",
     icon_size = 128,
     effects = {
       { type = "unlock-recipe", recipe = "solder" },
@@ -182,7 +182,7 @@ data:extend({
     heat_capacity = "0.1kJ",
     base_color = {r=0.75, g=0.65, b=0.1},
     flow_color = {r=0.7, g=1, b=0.1},
-    icon = "__bztin__/graphics/icons/organotins.png",
+    icon = "__bztin2__/graphics/icons/organotins.png",
     icon_size = 64,
     order = "a[fluid]-f[organotins]"
   },
@@ -207,7 +207,7 @@ data:extend({
   {
     type = "technology",
     name = "organotin-chemistry",
-    icon = "__bztin__/graphics/technology/organotins.png",
+    icon = "__bztin2__/graphics/technology/organotins.png",
     icon_size = 256,
     effects = {
       { type = "unlock-recipe", recipe = "organotins" },
@@ -228,7 +228,7 @@ data:extend({
   {
     type = "item",
     name = "tinned-cable",
-    icon = "__bztin__/graphics/icons/tinned-cable.png",
+    icon = "__bztin2__/graphics/icons/tinned-cable.png",
     icon_size = 64, icon_mipmaps = 4,
     subgroup = util.cablesg,
     order = "b[tinned-cable]",
@@ -252,7 +252,7 @@ data:extend({
   {
     type = "technology",
     name = "tinned-cable",
-    icon = "__bztin__/graphics/icons/tinned-cable.png",
+    icon = "__bztin2__/graphics/icons/tinned-cable.png",
     icon_size = 64, icon_mipmaps = 4,
     effects = {
       { type = "unlock-recipe", recipe = "tinned-cable" },
@@ -281,7 +281,7 @@ data:extend({
   {
     type = "item",
     name = "bronze-plate",
-    icon = "__bztin__/graphics/icons/bronze-plate.png",
+    icon = "__bztin2__/graphics/icons/bronze-plate.png",
     icon_size = 128,
     subgroup = "intermediate-product",
     order = "b[bronze-plate]",
@@ -319,7 +319,7 @@ data:extend({
     subgroup = "vulcanus-processes",
     order = "b[casting]-d[casting-tin-bronze]",
     icons = {
-      {icon = "__bztin__/graphics/icons/bronze-plate.png", icon_size = 128, shift={-4,4}},
+      {icon = "__bztin2__/graphics/icons/bronze-plate.png", icon_size = 128, shift={-4,4}},
       {icon = "__space-age__/graphics/icons/fluid/molten-copper.png", icon_size = 64, shift={4,-4}},
     },
     enabled = false,
@@ -391,7 +391,7 @@ data:extend({
     allow_productivity = true,
     energy_required = 2,
     icons = {
-      { icon="__bztin__/graphics/icons/tin-ore.png", icon_size=64},
+      { icon="__bztin2__/graphics/icons/tin-ore.png", icon_size=64},
       { icon="__base__/graphics/icons/fluid/steam.png", icon_size=64, tint={r=.9, g=.9, b=.1, a=.7}, scale=0.5, shift={-8,-8}},
     },
     ingredients = mods.bztitanium and {
@@ -408,7 +408,7 @@ data:extend({
   {
     type = "fluid",
     name = "molten-tin",
-    icon = "__bztin__/graphics/icons/molten-tin-sa.png",
+    icon = "__bztin2__/graphics/icons/molten-tin-sa.png",
     subgroup = "fluid",
     order = "b[new-fluid]-b[vulcanus]-d[molten-tin]",
     default_temperature = 1500,
@@ -444,8 +444,8 @@ data:extend({
     subgroup = "vulcanus-processes",
     order = "b[casting]-d[casting-tin]",
     icons = {
-      {icon = "__bztin__/graphics/icons/tin-plate.png", icon_size = 128, shift={-4,4}},
-      {icon = "__bztin__/graphics/icons/molten-tin-sa.png", icon_size = 64, shift={4,-4}},
+      {icon = "__bztin2__/graphics/icons/tin-plate.png", icon_size = 128, shift={-4,4}},
+      {icon = "__bztin2__/graphics/icons/molten-tin-sa.png", icon_size = 64, shift={4,-4}},
     },
     enabled = false,
     ingredients =
@@ -469,7 +469,7 @@ data:extend({
   {
     type = "item",
     name = "jellyskin",
-    icon = "__bztin__/graphics/icons/jellyskin.png",
+    icon = "__bztin2__/graphics/icons/jellyskin.png",
     icon_size = 64,
     subgroup = "agriculture-processes",
     order = "b[agriulture]-d[tin]",
@@ -492,8 +492,8 @@ data:extend({
     subgroup = "agriculture-processes",
     order = "e[agriculture]-a[tin]",
     icons = {
-      {icon = "__bztin__/graphics/icons/organotins.png", icon_size = 64},
-      {icon = "__bztin__/graphics/icons/jellyskin.png", icon_size=64, shift={0,-8}},
+      {icon = "__bztin2__/graphics/icons/organotins.png", icon_size = 64},
+      {icon = "__bztin2__/graphics/icons/jellyskin.png", icon_size=64, shift={0,-8}},
     },
     enabled = false,
     allow_productivity = true,
@@ -515,8 +515,8 @@ data:extend({
     subgroup = "agriculture-processes",
     order = "e[agriculture]-a[tin]",
     icons = {
-      {icon = "__bztin__/graphics/icons/organotins.png", icon_size = 64},
-      {icon = "__bztin__/graphics/icons/tin-ore.png", icon_size=64, scale=0.333, shift={0,8}},
+      {icon = "__bztin2__/graphics/icons/organotins.png", icon_size = 64},
+      {icon = "__bztin2__/graphics/icons/tin-ore.png", icon_size=64, scale=0.333, shift={0,8}},
     },
     enabled = false,
     allow_productivity = true,
@@ -538,7 +538,7 @@ util.add_product("jellynut-processing", util.item("jellyskin", 1, .25))
 util.add_ingredient("bioplastic", "organotins", 7.5)
 util.set_icons("bioplastic", {
   {icon = "__space-age__/graphics/icons/bioplastic.png", icon_size = 64},
-  {icon = "__bztin__/graphics/icons/organotins.png", icon_size = 64, scale=.25, shift={0,-8}},
+  {icon = "__bztin2__/graphics/icons/organotins.png", icon_size = 64, scale=.25, shift={0,-8}},
 })
 util.add_unlock("biochamber", "jellyskin-processing")
 util.add_unlock("biochamber", "tin-from-organotins")
@@ -551,7 +551,7 @@ data:extend({
     name = "metallic-asteroid-crushing-tin",
     icons =  {
       {icon = "__space-age__/graphics/icons/metallic-asteroid-crushing.png", icon_size=64},
-      {icon="__bztin__/graphics/icons/tin-ore.png", icon_size=64, scale =0.25, shift = {0,4}},
+      {icon="__bztin2__/graphics/icons/tin-ore.png", icon_size=64, scale =0.25, shift = {0,4}},
     },
     category = "crushing",
     subgroup="space-crushing",

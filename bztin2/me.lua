@@ -1,6 +1,6 @@
 local me = {}
 
-me.name = "bztin"
+me.name = "bztin2"
 me.resources = {{"tin-ore", "nauvis"}}
 me.list = {}
 me.recipes = {"tin-plate", "solder", "organotins",

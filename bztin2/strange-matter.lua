@@ -1,7 +1,7 @@
 local util = require("data-util");
 
 local ore = "tin-ore"
-local ore_icon = "__bztin__/graphics/icons/tin-ore.png"
+local ore_icon = "__bztin2__/graphics/icons/tin-ore.png"
 
 if mods["StrangeMatter"] then
 data:extend({
