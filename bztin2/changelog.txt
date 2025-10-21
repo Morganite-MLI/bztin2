@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.1.17
+Date: 21.10.2025
+  Changes:
+    - Switch to bz mods forks
+  Bug Fixes:
+    - Correct tin plate recipe for K2
+---------------------------------------------------------------------------------------------------
 Version: 2.1.16
 Date: 20.10.2025
   Legacy version meant to be played with my other forks and ATOM.
