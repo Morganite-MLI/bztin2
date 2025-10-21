@@ -20,7 +20,7 @@ if mods["space-age"] then
   util.add_prerequisite("moon-discovery-cerys", "alloy-separation")
 end
 
-if mods.bztitanium then
+if mods["bztitanium2"] then
   util.replace_ingredient("superconductor", "titanium-plate", "tin-plate")
 else
   util.add_ingredient("superconductor", "tin-plate", 1)

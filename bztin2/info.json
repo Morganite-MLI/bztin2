@@ -9,7 +9,7 @@
   "dependencies": [
     "base >= 2.0.0",
     "? bzfoundry2 >= 2.0.0",
-    "? bztitanium >= 1.2.0",
+    "? bztitanium2 >= 2.0.27",
     "? bzlead2 >= 2.0.29",
     "? bzzirconium >= 0.6.0",
     "? bztungsten2 >= 2.0.0",

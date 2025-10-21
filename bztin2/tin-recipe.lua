@@ -380,7 +380,7 @@ if (not mods["pyrawores"] and not mods["bobplates"] and not mods["angelssmelting
           { icon = "__bztin2__/graphics/icons/tin-ore.png", icon_size = 64 },
           { icon = "__base__/graphics/icons/fluid/steam.png", icon_size = 64, tint = { r = .9, g = .9, b = .1, a = .7 }, scale = 0.5, shift = { -8, -8 } },
         },
-        ingredients = mods.bztitanium and {
+        ingredients = mods["bztitanium2"] and {
           util.fluid("tin-sulfides", 40),
           util.fluid("vacuum", 1),
         } or {
