@@ -102,8 +102,8 @@ util.add_ingredient("se-space-biochemical-laboratory", "solder", 8)
 util.add_ingredient("se-decontamination-facility", "solder", 10)
 util.add_ingredient("se-life-support-facility", "solder", 40)
 
-util.multiply_recipe("lithium-sulfur-battery", 2)
-util.replace_some_ingredient("lithium-sulfur-battery", "copper-plate", 1, "tin-plate", 1)
+util.multiply_recipe("kr-lithium-sulfur-battery", 2)
+util.replace_some_ingredient("kr-lithium-sulfur-battery", "copper-plate", 1, "tin-plate", 1)
 
 util.add_ingredient("roboport", "solder", 20)
 util.add_ingredient("kr-large-roboport", "solder", 20)
@@ -155,7 +155,7 @@ if util.me.use_cable() then
 
   -- k2
   util.replace_ingredient("kr-advanced-lab", "copper-cable", "tinned-cable")
-  util.replace_ingredient("energy-absorber", "copper-cable", "tinned-cable")
+  util.replace_ingredient("kr-energy-absorber-equipment", "copper-cable", "tinned-cable")
   util.add_ingredient("kr-mineral-water-pumpjack", "tinned-cable", 5)
 end
 
