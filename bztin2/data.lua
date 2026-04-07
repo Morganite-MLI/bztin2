@@ -4,10 +4,9 @@ require("tin-recipe")
 require("tin-enriched")   -- Enriched Al for Krastorio 2
 require("tin-recipe-se")         -- Space Exploration
 require("compatibility.data.hot-metals")
+require("tin-matter")
 
 local util = require("data-util");
-
-util.prepare_recycling_helper()
 
 -- Global to determine which alloys to provide separation (recycling) recipes for
 alloys_to_separate = {
