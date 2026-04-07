@@ -32,9 +32,11 @@ end
 local organotins_quant = mods.Krastorio2 and 10 or 5
 util.replace_some_ingredient("plastic-bar", "petroleum-gas", organotins_quant, "organotins", organotins_quant)
 util.add_ingredient("poison-capsule", "organotins", 10)
-util.add_ingredient("slowdown-capsule", "organotins", 5)
 util.set_category("poison-capsule", "crafting-with-fluid")
-util.set_category("slowdown-capsule", "crafting-with-fluid")
+if not mods.Krastorio2 then
+    util.add_ingredient("slowdown-capsule", "organotins", 5)
+    util.set_category("slowdown-capsule", "crafting-with-fluid")
+end
 
 util.replace_ingredient("pipe-to-ground", mods["bzlead2"] and "lead-plate" or "iron-plate", "solder", 4)
 util.remove_ingredient("chemical-plant", "tungsten-plate")   -- keep ingredients managable
