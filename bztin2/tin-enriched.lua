@@ -36,13 +36,13 @@ data:extend(
     {
       mods["bzcarbon2"] and {type = "item", name = "graphite", amount = 1}
       or {type = "fluid", name = "sulfuric-acid", amount = 3},
-      {type = "fluid", name = "water", amount = 25, catalyst_amount = 25},
+      {type = "fluid", name = "water", amount = 25, ignored_by_productivity = 25},
       {type = "item",  name = "tin-ore", amount = 9}
     },
     results =
     { 
       {type = "item",  name = "enriched-tin", amount = 6},
-      {type = "fluid", name = "kr-dirty-water", amount = 25, catalyst_amount = 25}
+      {type = "fluid", name = "kr-dirty-water", amount = 25, ignored_by_productivity = 25}
     },
     crafting_machine_tint =
     {
@@ -96,11 +96,11 @@ data:extend(
 		always_show_products = true,
 		ingredients =
 		{
-			{type = "fluid", name = "kr-dirty-water", amount = 100, catalyst_amount = 100},
+			{type = "fluid", name = "kr-dirty-water", amount = 100, ignored_by_productivity = 100},
 		},
 		results =
 		{
-			{type = "fluid", name = "water", amount = 90, catalyst_amount = 90},
+			{type = "fluid", name = "water", amount = 90, ignored_by_productivity = 90},
 			{type = "item",  name = "stone", probability = 0.40, amount = 1},
 			{type = "item",  name = "tin-ore", probability = 0.10, amount = 1},
 		},
