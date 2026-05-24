@@ -1,4 +1,17 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.2.2
+Date: 24.05.2026
+  Thanks to Morganite for all the fixes
+  Bug Fixes:
+    - Fix matter liberation results
+    - Fix matter stabilizer use for matter to tin plate recipe
+    - Create matter recipes earlier for proper SE adjustments
+    - Remove unnecessary or deprecated calls to recycling-related functions
+    - Do not add organotins to slowdown capsule recipe when Krastorio 2 is installed
+    - Fix a couple more 248k prototype names (plus one lingering catalyst_amount)
+    - Fix catalyst amounts that weren't updated to the new keyword
+    - Tin plate product of glass should be ignored by stats too
+---------------------------------------------------------------------------------------------------
 Version: 2.2.1
 Date: 16.03.2026
   Bug Fixes:
