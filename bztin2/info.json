@@ -1,14 +1,14 @@
 {
   "name": "bztin2",
-  "version": "2.2.3",
-  "factorio_version": "2.0",
+  "version": "3.1.1",
+  "factorio_version": "2.1",
   "title": "Tin - Legacy",
   "description": "Adds tin, solder and more to the base game.",
   "author": "Brevven, cackling fiend, Morganite",
   "homepage": "https://discord.gg/ufvFUJtVwk",
   "dependencies": [
     "base >= 2.0.0",
-    "bzlib >= 1.2.3",
+    "bzlib >= 2.1.2",
     "? bzfoundry2 >= 2.0.0",
     "? bztitanium2 >= 2.0.27",
     "? bzlead2 >= 2.0.29",

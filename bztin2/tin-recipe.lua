@@ -8,7 +8,7 @@ if (not mods["pyrawores"] and not mods["bobplates"] and not mods["angelssmelting
     {
       type = "recipe",
       name = "tin-plate",
-      category = "smelting",
+      categories = {"smelting"},
       order = "d[tin-plate]",
       icons = (mods["Krastorio2"] and
         {
@@ -65,7 +65,7 @@ if (not mods["pyrawores"] and not mods["bobplates"] and not mods["angelssmelting
     {
       type = "recipe",
       name = "solder",
-      category = mods["space-age"] and "electronics" or "crafting",
+      categories = {mods["space-age"] and "electronics" or "crafting"},
       order = "d[solder]",
       enabled = true,
       energy_required = 1,
@@ -80,7 +80,7 @@ if (not mods["pyrawores"] and not mods["bobplates"] and not mods["angelssmelting
       {
         type = "recipe",
         name = "casting-solder",
-        category = "metallurgy",
+        categories = {"metallurgy"},
         subgroup = "vulcanus-processes",
         order = "z[casting]-d[casting-solder]",
         icons = {
@@ -171,7 +171,7 @@ if (not mods["pyrawores"] and not mods["bobplates"] and not mods["angelssmelting
     {
       type = "recipe",
       name = "organotins",
-      category = "chemistry",
+      categories = {"chemistry"},
       subgroup = "fluid-recipes",
       order = "h[organotins]",
       enabled = false,
@@ -225,7 +225,7 @@ if (not mods["pyrawores"] and not mods["bobplates"] and not mods["angelssmelting
       {
         type = "recipe",
         name = "tinned-cable",
-        category = "crafting",
+        categories = {"crafting"},
         order = "d[tinned-cable]",
         enabled = false,
         energy_required = 1.5,
@@ -280,7 +280,7 @@ if (not mods["pyrawores"] and not mods["bobplates"] and not mods["angelssmelting
       {
         type = "recipe",
         name = "bronze-plate",
-        category = "advanced-crafting",
+        categories = {"advanced-crafting"},
         order = "d[bronze-plate]",
         enabled = false,
         energy_required = 60,
@@ -301,7 +301,7 @@ if (not mods["pyrawores"] and not mods["bobplates"] and not mods["angelssmelting
         {
           type = "recipe",
           name = "casting-bronze",
-          category = "metallurgy",
+          categories = {"metallurgy"},
           subgroup = "vulcanus-processes",
           order = "b[casting]-d[casting-tin-bronze]",
           icons = {
@@ -345,7 +345,7 @@ if (not mods["pyrawores"] and not mods["bobplates"] and not mods["angelssmelting
         type = "recipe",
         name = "tin-sulfides",
         subgroup = "vulcanus-processes",
-        category = "chemistry",
+        categories = {"chemistry"},
         main_product = "tin-sulfides",
         enabled = false,
         allow_productivity = true,
@@ -371,7 +371,7 @@ if (not mods["pyrawores"] and not mods["bobplates"] and not mods["angelssmelting
         type = "recipe",
         name = "tin-sulfide-processing",
         subgroup = "vulcanus-processes",
-        category = "chemistry",
+        categories = {"chemistry"},
         main_product = "tin-ore",
         enabled = false,
         allow_productivity = true,
@@ -407,7 +407,7 @@ if (not mods["pyrawores"] and not mods["bobplates"] and not mods["angelssmelting
       {
         type = "recipe",
         name = "molten-tin",
-        category = "metallurgy",
+        categories = {"metallurgy"},
         subgroup = "vulcanus-processes",
         order = "a[melting]-d[molten-tin]",
         auto_recycle = false,
@@ -426,7 +426,7 @@ if (not mods["pyrawores"] and not mods["bobplates"] and not mods["angelssmelting
       {
         type = "recipe",
         name = "casting-tin",
-        category = "metallurgy",
+        categories = {"metallurgy"},
         subgroup = "vulcanus-processes",
         order = "b[casting]-d[casting-tin]",
         icons = {
@@ -474,7 +474,7 @@ if (not mods["pyrawores"] and not mods["bobplates"] and not mods["angelssmelting
       {
         type = "recipe",
         name = "jellyskin-processing",
-        category = "organic",
+        categories = {"organic"},
         subgroup = "agriculture-processes",
         order = "e[agriculture]-a[tin]",
         icons = {
@@ -497,7 +497,7 @@ if (not mods["pyrawores"] and not mods["bobplates"] and not mods["angelssmelting
       {
         type = "recipe",
         name = "tin-from-organotins",
-        category = "organic",
+        categories = {"organic"},
         subgroup = "agriculture-processes",
         order = "e[agriculture]-a[tin]",
         icons = {
@@ -539,7 +539,7 @@ if (not mods["pyrawores"] and not mods["bobplates"] and not mods["angelssmelting
           { icon = "__space-age__/graphics/icons/metallic-asteroid-crushing.png", icon_size = 64 },
           { icon = "__bztin2__/graphics/icons/tin-ore.png",                       icon_size = 64, scale = 0.25, shift = { 0, 4 } },
         },
-        category = "crushing",
+        categories = {"crushing"},
         subgroup = "space-crushing",
         order = "b-a-a",
         auto_recycle = false,
@@ -552,7 +552,7 @@ if (not mods["pyrawores"] and not mods["bobplates"] and not mods["angelssmelting
         results =
         {
           { type = "item", name = "tin-ore",                 amount = 15 },
-          { type = "item", name = "metallic-asteroid-chunk", amount = 1, probability = 0.2 }
+          { type = "item", name = "metallic-asteroid-chunk", amount = 1, independent_probability = 0.2 }
         },
         allow_productivity = true,
         allow_decomposition = false

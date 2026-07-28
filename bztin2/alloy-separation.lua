@@ -5,7 +5,7 @@ local recycling = require("__quality__.prototypes.recycling")
 
 function recipe_is_separable(recipe)
   for _, category in pairs(not_separable) do
-    if recipe.category == category then return false end
+    if util.contains(recipe.categories,  category) then return false end
   end
   return true
 end
@@ -15,7 +15,7 @@ function generate_alloy_separation_recipe(alloy, recipe)
   {
     type = "recipe",
     subgroup = "alloy-separation",
-    category = "recycling"
+    categories = {"recycling"}
   }
 
   if recipe.result or recipe.results then

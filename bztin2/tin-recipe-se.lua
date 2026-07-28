@@ -41,7 +41,7 @@ if mods["space-exploration"] then
   },
   {
     type = "recipe",
-    category = "smelting",
+    categories = {"smelting"},
     name = "molten-tin",
     subgroup = "tin",
     results = {
@@ -60,7 +60,7 @@ if mods["space-exploration"] then
   {
     type = "recipe",
     name = "tin-ingot",
-    category = "casting",
+    categories = {"casting"},
     results = {{type = "item", name = "tin-ingot", amount = 1}},
     energy_required = 18.75,
     ingredients = {
@@ -72,7 +72,7 @@ if mods["space-exploration"] then
   },
   {
     type = "recipe",
-    category = "crafting",
+    categories = {"crafting"},
     name = "tin-ingot-to-plate",
 
     icons = {
